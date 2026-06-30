@@ -1,0 +1,48 @@
+{
+	"format_version": "1.21.90",
+	"minecraft:block": {
+		"description": {
+			"identifier": "electron:coal_generator",
+			"menu_category": {
+				"category": "items"
+			},
+			"states": {
+				"electron:active": [false, true]
+			}
+		},
+		"components": {
+			"electron:coal_generator": {},
+
+			"minecraft:collision_box": true,
+			"minecraft:selection_box": true,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 5
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 30
+			},
+			"minecraft:geometry": "geometry.coal_generator",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "coal_generator",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:map_color": "#7d7d7d",
+			"tag:minecraft:is_pickaxe_item_destructible": {}
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('electron:active')",
+				"components": {
+					"minecraft:material_instances": {
+						"*": {
+							"texture": "coal_generator_on",
+							"render_method": "alpha_test"
+						}
+					}
+				}
+			}
+		]
+	}
+}

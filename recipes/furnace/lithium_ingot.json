@@ -1,0 +1,17 @@
+{
+  "format_version": "1.17.41",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "electron:raw_spodumene"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "electron:raw_spodumene",
+    "output": {
+      "item": "electron:lithium_ingot",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:refined_uranium_bar"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ATA",
+      "BPB",
+      "ATA"
+    ],
+    "key": {
+      "P": {
+        "item": "electron:refined_uranium_ingot"
+      },
+      "T": {
+        "item": "electron:reinforced_alloy_plate"
+      },
+      "A": {
+        "item": "electron:reinforced_alloy"
+      },
+      "B": {
+        "item": "electron:reinforced_alloy_stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:refined_uranium"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:refined_uranium_bar",
+        "count": 1
+      }
+    ]
+  }
+}

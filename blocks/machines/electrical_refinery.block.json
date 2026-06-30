@@ -1,0 +1,71 @@
+{
+	"format_version": "1.21.90",
+	"minecraft:block": {
+		"description": {
+			"identifier": "electron:electrical_refinery",
+			"menu_category": {
+				"category": "items"
+			},
+			"states": {
+				"electron:has_uranium": [false, true],
+				"electron:active": [false, true]
+			}
+		},
+		"components": {
+			"electron:electrical_refinery": {},
+
+			"minecraft:collision_box": true,
+			"minecraft:selection_box": true,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 5
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 30
+			},
+			"minecraft:geometry": "geometry.electrical_refinery",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "electrical_refinery3",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:map_color": "#ffffff",
+			"tag:minecraft:is_pickaxe_item_destructible": {}
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('electron:active') == true && q.block_state('electron:has_uranium') == true",
+				"components": {
+					"minecraft:material_instances": {
+						"*": {
+							"texture": "electrical_refinery1",
+							"render_method": "alpha_test"
+						}
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:active') == false && q.block_state('electron:has_uranium') == true",
+				"components": {
+					"minecraft:material_instances": {
+						"*": {
+							"texture": "electrical_refinery2",
+							"render_method": "alpha_test"
+						}
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:active') == false && q.block_state('electron:has_uranium') == false",
+				"components": {
+					"minecraft:material_instances": {
+						"*": {
+							"texture": "electrical_refinery3",
+							"render_method": "alpha_test"
+						}
+					}
+				}
+			}
+		]
+	}
+}

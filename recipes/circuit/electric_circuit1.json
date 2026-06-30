@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:electric_circuit1"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AAA",
+      "ABA",
+      "AAA"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:redstone"
+      },
+      "B": {
+        "item": "electron:circuit_plate"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:circuit_plate"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:electric_circuit1",
+        "count": 1
+      }
+    ]
+  }
+}

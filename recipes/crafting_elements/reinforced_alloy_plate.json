@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:reinforced_alloy_plate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PTP",
+      "TPT",
+      "PTP"
+    ],
+    "key": {
+      "P": {
+        "item": "electron:reinforced_alloy"
+      },
+      "T": {
+        "item": "electron:reinforced_alloy_stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:reinforced_alloy"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:reinforced_alloy_plate",
+        "count": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+	"format_version": "1.21.90",
+	"minecraft:block": {
+		"description": {
+			"identifier": "electron:fission_nuclear_reactor",
+			"menu_category": {
+				"category": "items"
+			}
+		},
+		"components": {
+			"electron:nuclear_reactor": {},
+
+			"minecraft:collision_box": true,
+			"minecraft:selection_box": true,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 5
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 30
+			},
+			"minecraft:geometry": "geometry.nuclear_reactor",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "nuclear_reactor",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:map_color": "#4f4f4f",
+			"tag:minecraft:is_pickaxe_item_destructible": {}
+		}
+	}
+}

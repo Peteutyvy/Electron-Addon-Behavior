@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:crafting_items_catalog": {
+    "categories": [
+      {
+        "category_name": "items",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "electron:cable1",
+              "name": "electron:cables"
+            },
+            "items": [
+              "electron:cable1",
+              "electron:cable2",
+              "electron:cable3"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "electron:be_orb",
+              "name": "electron:be_orbs"
+            },
+            "items": [
+              "electron:be_orb",
+              "electron:be_orb_big",
+              "electron:be_orb_compressed",
+              "electron:be_orb_charged",
+              "electron:be_orb_supercharged"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

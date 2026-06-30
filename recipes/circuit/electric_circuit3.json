@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:electric_circuit3"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "CCC",
+      "BCB",
+      "CCC"
+    ],
+    "key": {
+      "B": {
+        "item": "electron:electric_circuit2"
+      },
+      "C": {
+        "item": "minecraft:redstone_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:circuit_plate"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:electric_circuit3",
+        "count": 1
+      }
+    ]
+  }
+}

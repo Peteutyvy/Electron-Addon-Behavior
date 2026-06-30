@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:steel_stick"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " P",
+      "P "
+    ],
+    "key": {
+      "P": {
+        "item": "electron:steel_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:steel_ingot"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:steel_stick",
+        "count": 4
+      }
+    ]
+  }
+}

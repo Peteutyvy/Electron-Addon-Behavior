@@ -1,0 +1,111 @@
+{
+	"format_version": "1.21.90",
+	"minecraft:block": {
+		"description": {
+			"identifier": "electron:lithium_battery_upgraded",
+			"menu_category": {
+				"category": "items"
+			},
+			"states": {
+				"electron:charge_level": {
+					"values": { "min": 0, "max": 8 }
+				}
+			}
+		},
+		"components": {
+			"electron:battery": {},
+
+			"minecraft:collision_box": true,
+			"minecraft:selection_box": true,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 5
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 30
+			},
+			"minecraft:geometry": "geometry.lithium_battery_upgraded",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "lithium_battery_upgraded",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:map_color": "#ffffff",
+			"tag:minecraft:is_pickaxe_item_destructible": {}
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('electron:charge_level') == 0",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded0", "render_method": "alpha_test" }
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:charge_level') == 1",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded1", "render_method": "alpha_test" }
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:charge_level') == 2",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded2", "render_method": "alpha_test" }
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:charge_level') == 3",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded3", "render_method": "alpha_test" }
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:charge_level') == 4",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded4", "render_method": "alpha_test" }
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:charge_level') == 5",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded5", "render_method": "alpha_test" }
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:charge_level') == 6",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded6", "render_method": "alpha_test" }
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:charge_level') == 7",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded7", "render_method": "alpha_test" }
+					}
+				}
+			},
+			{
+				"condition": "q.block_state('electron:charge_level') == 8",
+				"components": {
+					"minecraft:material_instances": {
+						"*": { "texture": "lithium_battery_upgraded8", "render_method": "alpha_test" }
+					}
+				}
+			}
+		]		
+	}
+}

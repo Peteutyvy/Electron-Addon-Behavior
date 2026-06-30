@@ -1,0 +1,60 @@
+{
+	"format_version": "1.21.100",
+	"minecraft:block": {
+		"description": {
+			"identifier": "electron:cable_connector",
+			"menu_category": {
+				"category": "items"
+			}
+		},
+		"components": {
+			"electron:cable_connector": {},
+
+			"minecraft:collision_box": {
+				"origin": [-2.5, 0, -2.5],
+				"size": [5, 5, 5]
+			},
+			"minecraft:selection_box": {
+				"origin": [-2.5, 0, -2.5],
+				"size": [5, 5, 5]
+			},
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 2
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 15
+			},
+			"minecraft:geometry": {
+				"identifier": "geometry.cable_connector"
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "cable_connector",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:map_color": "#5f4a2b",
+			"tag:minecraft:is_pickaxe_item_destructible": {},
+			"minecraft:liquid_detection": {
+				"detection_rules": [
+					{
+						"liquid_type": "water",
+						"can_contain_liquid": true,
+						"on_liquid_touches": "no_reaction"
+					}
+				]
+			},
+			"minecraft:item_visual": {
+				"geometry": {
+					"identifier": "geometry.cable_connector"
+				},
+				"material_instances": {
+					"*": {
+						"texture": "cable_connector",
+						"render_method": "alpha_test"
+					}
+				}
+			}
+		}
+	}
+}

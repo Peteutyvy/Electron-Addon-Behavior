@@ -1,0 +1,17 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "electron:spodumene_ore_feature"
+    },
+    "count": 5,
+    "replace_rules": [
+      {
+        "places_block": "electron:spodumene_ore",
+        "may_replace": [
+          "minecraft:stone"
+        ]
+      }
+    ]
+  }
+}

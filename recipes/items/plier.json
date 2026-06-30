@@ -1,0 +1,41 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:plier"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " P ",
+      "TOP",
+      "KT "
+    ],
+    "key": {
+      "P": {
+        "item": "minecraft:iron_nugget"
+      },
+      "T": {
+        "item": "minecraft:leather"
+      },
+      "O": {
+        "item": "minecraft:iron_ingot"
+      },
+      "K": {
+        "item": "minecraft:stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:crafting_table"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:plier",
+        "count": 1
+      }
+    ]
+  }
+}

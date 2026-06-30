@@ -1,0 +1,17 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "electron:deepslate_uranium_ore_feature"
+    },
+    "count": 4,
+    "replace_rules": [
+      {
+        "places_block": "electron:deepslate_uranium_ore",
+        "may_replace": [
+          "minecraft:deepslate"
+        ]
+      }
+    ]
+  }
+}

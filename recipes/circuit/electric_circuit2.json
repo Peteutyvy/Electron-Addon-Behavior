@@ -1,0 +1,38 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:electric_circuit2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ACA",
+      "BCB",
+      "ACA"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:redstone"
+      },
+      "B": {
+        "item": "electron:electric_circuit1"
+      },
+      "C": {
+        "item": "minecraft:redstone_block"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:circuit_plate"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:electric_circuit2",
+        "count": 1
+      }
+    ]
+  }
+}

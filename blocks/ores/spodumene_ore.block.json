@@ -1,0 +1,31 @@
+{
+	"format_version": "1.21.100",
+	"minecraft:block": {
+		"description": {
+			"identifier": "electron:spodumene_ore",
+			"menu_category": {
+				"category": "items"
+			}
+		},
+		"components": {
+			"minecraft:collision_box": true,
+			"minecraft:selection_box": true,
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 2.5
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 30
+			},
+			"minecraft:geometry": "geometry.spodumene_ore",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "spodumene_ore",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:map_color": "#555555",
+			"tag:minecraft:is_pickaxe_item_destructible": {},
+			"minecraft:loot": "loot_tables/blocks/spodumene_ore.json"
+		}
+	}
+}

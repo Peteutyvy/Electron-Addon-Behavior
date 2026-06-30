@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:steel_dust"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " P ",
+      "PTP",
+      " P "
+    ],
+    "key": {
+      "P": {
+        "item": "minecraft:coal"
+      },
+      "T": {
+        "item": "minecraft:iron_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:steel_dust",
+        "count": 1
+      }
+    ]
+  }
+}

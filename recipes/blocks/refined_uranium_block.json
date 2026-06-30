@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:refined_uranium_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PPP",
+      "PPP",
+      "PPP"
+    ],
+    "key": {
+      "P": {
+        "item": "electron:refined_uranium_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:refined_uranium_ingot"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:refined_uranium_block",
+        "count": 1
+      }
+    ]
+  }
+}

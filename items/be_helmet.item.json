@@ -1,0 +1,35 @@
+{
+	"format_version": "1.20.50",
+	"minecraft:item": {
+		"description": {
+			"identifier": "electron:be_helmet",
+			"menu_category": {
+				"category": "equipment",
+				"group": "itemGroup.name.helmet"
+			}
+		},
+		"components": {
+			"minecraft:max_stack_size": 1,
+			"minecraft:icon": "be_helmet",
+			"minecraft:wearable": {
+				"slot": "slot.armor.head",
+				"protection": 1
+			},
+			"minecraft:enchantable": {
+				"slot": "armor_head",
+				"value": 16
+			},
+			"minecraft:durability": {
+				"max_durability": 1055
+			},
+			"minecraft:repairable": {
+				"repair_items": [
+					{
+						"items": ["electron:steel_ingot"],
+						"repair_amount": 263
+					}
+				]
+			}
+		}
+	}
+}

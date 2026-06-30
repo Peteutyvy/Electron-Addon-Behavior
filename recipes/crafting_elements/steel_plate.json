@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:steel_plate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "PTP",
+      "TPT",
+      "PTP"
+    ],
+    "key": {
+      "P": {
+        "item": "electron:steel_ingot"
+      },
+      "T": {
+        "item": "electron:steel_stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:steel_ingot"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:steel_plate",
+        "count": 1
+      }
+    ]
+  }
+}

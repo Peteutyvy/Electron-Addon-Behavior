@@ -1,0 +1,44 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:coal_generator"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "DCD",
+      "EBE",
+      "AAA"
+    ],
+    "key": {
+      "A": {
+        "item": "minecraft:iron_block"
+      },
+      "B": {
+        "item": "minecraft:blast_furnace"
+      },
+      "C": {
+        "item": "electron:electrical_connector"
+      },
+      "D": {
+        "item": "minecraft:iron_ingot"
+      },
+      "E": {
+        "item": "electron:electric_circuit1"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:coal_generator",
+        "count": 1
+      }
+    ]
+  }
+}

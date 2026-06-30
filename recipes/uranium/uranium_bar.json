@@ -1,0 +1,41 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:uranium_bar"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "ATA",
+      "BPB",
+      "ATA"
+    ],
+    "key": {
+      "P": {
+        "item": "electron:uranium_ingot"
+      },
+      "T": {
+        "item": "electron:steel_plate"
+      },
+      "A": {
+        "item": "electron:steel_ingot"
+      },
+      "B": {
+        "item": "electron:steel_stick"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:uranium"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:uranium_bar",
+        "count": 1
+      }
+    ]
+  }
+}

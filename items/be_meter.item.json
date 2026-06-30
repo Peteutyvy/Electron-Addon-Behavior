@@ -1,0 +1,17 @@
+{
+	"format_version": "1.21.90",
+	"minecraft:item": {
+		"description": {
+			"identifier": "electron:be_meter",
+			"menu_category": {
+				"category": "items"
+			}
+		},
+		"components": {
+			"electron:be_meter": {},
+
+			"minecraft:max_stack_size": 1,
+			"minecraft:icon": "be_meter"
+		}
+	}
+}

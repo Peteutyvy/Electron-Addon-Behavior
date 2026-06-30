@@ -1,0 +1,17 @@
+{
+  "format_version": "1.17.41",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "electron:steel_ingot"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "electron:steel_dust",
+    "output": {
+      "item": "electron:steel_ingot",
+      "count": 1
+    }
+  }
+}

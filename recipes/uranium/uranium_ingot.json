@@ -1,0 +1,30 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:uranium_ingot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "AAA"
+    ],
+    "key": {
+      "A": {
+        "item": "electron:uranium"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:uranium"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:uranium_ingot",
+        "count": 1
+      }
+    ]
+  }
+}

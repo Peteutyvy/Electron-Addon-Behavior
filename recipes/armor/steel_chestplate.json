@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:steel_chestplate"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "T T",
+      "TTT",
+      "TTT"
+    ],
+    "key": {
+      "T": {
+        "item": "electron:steel_ingot"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:crafting_table"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:steel_chestplate",
+        "count": 1
+      }
+    ]
+  }
+}

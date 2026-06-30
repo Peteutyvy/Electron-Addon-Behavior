@@ -1,0 +1,38 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:cable3"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "TPT",
+      "TOT",
+      "TPT"
+    ],
+    "key": {
+      "P": {
+        "item": "minecraft:copper_ingot"
+      },
+      "T": {
+        "item": "electron:copper_wire"
+      },
+      "O": {
+        "item": "minecraft:diamond"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:crafting_table"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:cable3",
+        "count": 1
+      }
+    ]
+  }
+}

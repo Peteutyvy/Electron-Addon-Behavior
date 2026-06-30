@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.50",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "electron:reinforced_alloy_stick"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      " T ",
+      "T  "
+    ],
+    "key": {
+      "T": {
+        "item": "electron:reinforced_alloy"
+      }
+    },
+    "unlock": [
+      {
+        "item": "electron:reinforced_alloy"
+      }
+    ],
+    "result": [
+      {
+        "item": "electron:reinforced_alloy_stick",
+        "count": 4
+      }
+    ]
+  }
+}
